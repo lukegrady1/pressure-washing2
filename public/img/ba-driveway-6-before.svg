@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" role="img" aria-label="BEFORE">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fb0ae"/>
+      <stop offset="1" stop-color="#c2c4b4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="750" fill="url(#sky)"/>
+  <!-- ground -->
+  <rect x="0" y="495" width="1000" height="255.00000000000003" fill="#7d745c"/>
+  <!-- house -->
+  <rect x="160" y="300" width="500" height="225" fill="#b9b29a"/>
+  <polygon points="130,300 410,165 690,300" fill="#3f4138"/>
+  <rect x="220" y="360" width="60" height="67.5" fill="#9fb0ae" opacity="0.7"/>
+  <rect x="340" y="412.50000000000006" width="60" height="112.5" fill="#3f4138" opacity="0.8"/>
+  <rect x="460" y="360" width="60" height="67.5" fill="#9fb0ae" opacity="0.7"/>
+  <g opacity="0.5">
+         <circle cx="0" cy="337.5" r="2" fill="#3a3a30"/><circle cx="53" cy="374.5" r="3" fill="#3a3a30"/><circle cx="106" cy="411.5" r="4" fill="#3a3a30"/><circle cx="159" cy="448.5" r="5" fill="#3a3a30"/><circle cx="212" cy="485.5" r="6" fill="#3a3a30"/><circle cx="265" cy="522.5" r="7" fill="#3a3a30"/><circle cx="318" cy="559.5" r="2" fill="#3a3a30"/><circle cx="371" cy="596.5" r="3" fill="#3a3a30"/><circle cx="424" cy="633.5" r="4" fill="#3a3a30"/><circle cx="477" cy="670.5" r="5" fill="#3a3a30"/><circle cx="530" cy="707.5" r="6" fill="#3a3a30"/><circle cx="583" cy="369.5" r="7" fill="#3a3a30"/><circle cx="636" cy="406.5" r="2" fill="#3a3a30"/><circle cx="689" cy="443.5" r="3" fill="#3a3a30"/><circle cx="742" cy="480.5" r="4" fill="#3a3a30"/><circle cx="795" cy="517.5" r="5" fill="#3a3a30"/><circle cx="848" cy="554.5" r="6" fill="#3a3a30"/><circle cx="901" cy="591.5" r="7" fill="#3a3a30"/><circle cx="954" cy="628.5" r="2" fill="#3a3a30"/><circle cx="7" cy="665.5" r="3" fill="#3a3a30"/><circle cx="60" cy="702.5" r="4" fill="#3a3a30"/><circle cx="113" cy="364.5" r="5" fill="#3a3a30"/><circle cx="166" cy="401.5" r="6" fill="#3a3a30"/><circle cx="219" cy="438.5" r="7" fill="#3a3a30"/><circle cx="272" cy="475.5" r="2" fill="#3a3a30"/><circle cx="325" cy="512.5" r="3" fill="#3a3a30"/><circle cx="378" cy="549.5" r="4" fill="#3a3a30"/><circle cx="431" cy="586.5" r="5" fill="#3a3a30"/><circle cx="484" cy="623.5" r="6" fill="#3a3a30"/><circle cx="537" cy="660.5" r="7" fill="#3a3a30"/><circle cx="590" cy="697.5" r="2" fill="#3a3a30"/><circle cx="643" cy="359.5" r="3" fill="#3a3a30"/><circle cx="696" cy="396.5" r="4" fill="#3a3a30"/><circle cx="749" cy="433.5" r="5" fill="#3a3a30"/><circle cx="802" cy="470.5" r="6" fill="#3a3a30"/><circle cx="855" cy="507.5" r="7" fill="#3a3a30"/><circle cx="908" cy="544.5" r="2" fill="#3a3a30"/><circle cx="961" cy="581.5" r="3" fill="#3a3a30"/><circle cx="14" cy="618.5" r="4" fill="#3a3a30"/><circle cx="67" cy="655.5" r="5" fill="#3a3a30"/><circle cx="120" cy="692.5" r="6" fill="#3a3a30"/><circle cx="173" cy="354.5" r="7" fill="#3a3a30"/><circle cx="226" cy="391.5" r="2" fill="#3a3a30"/><circle cx="279" cy="428.5" r="3" fill="#3a3a30"/><circle cx="332" cy="465.5" r="4" fill="#3a3a30"/><circle cx="385" cy="502.5" r="5" fill="#3a3a30"/><circle cx="438" cy="539.5" r="6" fill="#3a3a30"/><circle cx="491" cy="576.5" r="7" fill="#3a3a30"/><circle cx="544" cy="613.5" r="2" fill="#3a3a30"/><circle cx="597" cy="650.5" r="3" fill="#3a3a30"/><circle cx="650" cy="687.5" r="4" fill="#3a3a30"/><circle cx="703" cy="349.5" r="5" fill="#3a3a30"/><circle cx="756" cy="386.5" r="6" fill="#3a3a30"/><circle cx="809" cy="423.5" r="7" fill="#3a3a30"/><circle cx="862" cy="460.5" r="2" fill="#3a3a30"/><circle cx="915" cy="497.5" r="3" fill="#3a3a30"/><circle cx="968" cy="534.5" r="4" fill="#3a3a30"/><circle cx="21" cy="571.5" r="5" fill="#3a3a30"/><circle cx="74" cy="608.5" r="6" fill="#3a3a30"/><circle cx="127" cy="645.5" r="7" fill="#3a3a30"/>
+         <rect x="0" y="315" width="1000" height="434.99999999999994" fill="#5a5440" opacity="0.28"/>
+       </g>
+  <!-- label chip -->
+  <rect x="40" y="30" width="90" height="34" rx="6" fill="#16181d"/>
+  <text x="54" y="53" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#faf8f4" letter-spacing="1">BEFORE</text>
+  <text x="42" y="94" font-family="Arial, sans-serif" font-size="13" fill="#faf8f4" opacity="0.92">Walkway — West Boylston, MA</text>
+</svg>
